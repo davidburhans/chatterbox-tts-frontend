@@ -1,0 +1,7 @@
+{
+  "name": "Chatterbox TTS Frontend",
+  "description": "A responsive, single-page React application to serve as the user interface for the Chatterbox Text-to-Speech (TTS) server. The application enables users to generate speech from text, manage audio files for voice cloning, and configure the server settings.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
